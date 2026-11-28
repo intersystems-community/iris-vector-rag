@@ -92,3 +92,17 @@ tree — commit with `SKIP=tdd-compliance`.
 - Never cross containers — `iris-vector-rag-iris` only
 - Test-first; E2E gate before next phase
 - `IRIS_BACKEND_MODE=community` for single-connection test runs
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs are local markdown files under `.scratch/<feature-slug>/` (no GitHub Issues). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-role vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`), recorded as a `Status:` line in each ticket. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: glossary in `CONTEXT.md`, ADRs in `docs/adr/`. See `docs/agents/domain.md`.
